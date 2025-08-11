@@ -1,0 +1,24 @@
+# === Python build artifacts ===
+__pycache__/
+*.py[cod]
+*.pyd
+
+# === Virtual env ===
+venv/
+.venv/
+env/
+.env/
+
+# === Weights / large artifacts ===
+*.pth
+
+# === Videos / media ===
+videos/
+videos/**
+*.mp4
+*.avi
+*.mov
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
